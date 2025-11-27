@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial;
+  }
+  
+  /* Header */
+  header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+  }
+  
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 40px;
+    background-color: blue;
+    color: red;
+  }
+  
+  .profile-photo {
+    width: 250px;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  /* Boxes in About */
+  .about-grid {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+  }
+  
+  .box {
+    background: #6315bd;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* Contact form */
+  .contact-section {
+    padding: 20px;
+    background: blue;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  form input,
+  form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+  }
+  button{
+    background-color: red;
+    border-radius: 10px;
+  }
+  
+  /* Modal Styling */
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .close-btn {
+    float: right;
+    cursor: pointer;
+  }
+  
+  footer{
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+  }
